@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWAIS AHMAD - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Awais</div>
+            <div class="nav-menu">
+                <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Avatar Circle Below Navbar
+ <div class="navbar-avatar">
+  <div class="avatar-circle">
+    <span class="avatar-text">JD</span>
+  </div>
+</div> -->
+
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background"> </div>
+        <div class="hero-content">
+            <div class="hero-avatar">
+                <div class="avatar-wrapper">
+                    <img src="suit.jpg" alt="Profile Photo" class="avatar-image">
+                    <div class="avatar-glow"></div>
+                </div>
+            </div>
+            <h1 class="hero-title">AWAIS AHMAD</h1>
+            <p class="hero-subtitle">An Undergraduate Btech Cse Student At SOA ITER</p>
+            <p class="hero-description">
+                Passionate about creating beautiful, functional, and user-centered digital experiences.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('projects')">
+                    View My Work
+                </button>
+                <!-- <button class="btn btn-outline" onclick="downloadCV()">
+                    <i class="fas fa-download"></i>
+                    Download CV
+                </button> -->
+            </div>
+            <div class="hero-social">
+                <a href="https://github.com/consoleawais12" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/awais-ahmad-b3a0b5340?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:awaisahmadmizz321@gmail.com@gmail.com?subject=Hello&body=I%20want%20to%20contact%20you" class="social-link"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-content">
+               <div class="about-img">
+  <img src="awais.jpg" alt="Awais Photo" class="about-photo" />
+</div>
+
+                <div class="about-text">
+                    <p>
+                       I’m Awais Ahmad, a B.Tech second-year student at SOA University’s Institute of Technical Education and Research (ITER). I have a strong passion for both coding and dancing, which allows me to express creativity in different ways—through technology and movement. 
+                    </p>
+                    <p>
+            Whether it's building logic through code or expressing rhythm through dance, I find joy in learning and pushing my limits. I’m always eager to explore new opportunities that help me grow as a developer and as an individual.
+
+
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>NTPC Kaniha,Odisha</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-calendar"></i>
+                            <span>Available for Internships</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-code skill-icon"></i>
+                        <h3 class="skill-name">JAVA</h3>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-info">
+                            <span>Proficiency</span>
+                            <span class="progress-percent">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-code skill-icon"></i>
+                        <h3 class="skill-name">DSA</h3>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-info">
+                            <span>Proficiency</span>
+                            <span class="progress-percent">86%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="86"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-globe skill-icon"></i>
+                        <h3 class="skill-name">HTML</h3>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-info">
+                            <span>Proficiency</span>
+                            <span class="progress-percent">98%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="98"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-database skill-icon"></i>
+                        <h3 class="skill-name">CSS</h3>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-info">
+                            <span>Proficiency</span>
+                            <span class="progress-percent">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-palette skill-icon"></i>
+                        <h3 class="skill-name">Javascript</h3>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-info">
+                            <span>Proficiency</span>
+                            <span class="progress-percent">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-database skill-icon"></i>
+                        <h3 class="skill-name">React js</h3>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-info">
+                            <span>Proficiency</span>
+                            <span class="progress-percent">65%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="65"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="Netflix clone - Personal - Microsoft​ Edge 29-07-2025 09_06_48.PNG" alt="E-Commerce Platform">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">NETFLIX-Clone</h3>
+                        <p class="project-description">
+                            A Netflix clone is a video streaming application or web platform that replicates the core features, user interface, and experience of the popular streaming service Netflix
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">Css</span>
+                            <span class="tech-tag">Javascript</span>
+                            <!-- <span class="tech-tag">Stripe</span> -->
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/consoleawais12/NETFLIX-clone.git" class="project-link">
+                                     <!-- <a href="https://github.com/consoleawais12/NETFLIX-clone.git" target="_blank" class="project link"></a> -->
+                                      <!-- <a href="https://github.com/consoleawais12/NETFLIX-clone.git" class="project-link" target="_blank"></a> -->
+
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="https://consoleawais12.github.io/NETFLIX-clone/" class="project-link primary">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="Build a Flappy Bird Game using HTML CSS & JavaScript - YouTube - Google Chrome 29-07-2025 14_45_47.PNG" alt="Task Management App">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Flappy Bird Game</h3>
+                        <p class="project-description">
+                           The Flappy Bird PC version is an arcade-style side-scrolling game where players control a small bird by pressing a key (up arrow key) to make it "flap" upwards, navigating through gaps in vertical pipes arranged at varying heights(You can play it only on PC).
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">Tailwind css</span>
+                            <span class="tech-tag">javascript</span>
+                            <!-- <span class="tech-tag">Tailwind</span> -->
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/consoleawais12/Flappy-Bird-game.git" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="https://consoleawais12.github.io/Flappy-Bird-game/" class="project-link primary">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="Budget App - Personal - Microsoft​ Edge 29-07-2025 22_33_41.PNG" alt="Weather Dashboard">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Budget App</h3>
+                        <p class="project-description">
+                          A budget app is a personal finance tool designed to help users manage their income, expenses, and financial goals in a convenient and organized way.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">Css</span>
+                            <span class="tech-tag">Javascript</span>
+                            <!-- <span class="tech-tag">CSS3</span> -->
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/consoleawais12/Budget-App.git" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href=" https://consoleawais12.github.io/Budget-App/" class="project-link primary">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="Medium Coding Quiz and 1 more page - Personal - Microsoft​ Edge 30-07-2025 08_52_40.PNG" alt="E-Commerce Platform">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Quiz-App</h3>
+                        <p class="project-description">
+                            An interactive multiple-choice quiz game that displays questions, collects answers, and provides a score at the end.It contains different type of Questions like, Single or Multi Select, Fill in the Blanks or more.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">Css</span>
+                            <span class="tech-tag">Javascript</span>
+                            <!-- <span class="tech-tag">Stripe</span> -->
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/consoleawais12/Quiz-Game.git" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="https://consoleawais12.github.io/Quiz-Game/" class="project-link primary">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+                   <div class="project-card">
+                    <div class="project-image">
+                        <img src="Microsoft Clipchamp 29-07-2025 22_53_32.PNG" alt="Task Management App">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Snake Game</h3>
+                        <p class="project-description">
+                            The snake game is a classic arcade game where the player controls a snake that moves continuously on a grid, aiming to eat food items that appear at random locations(You can play it only on PC).
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Javascript</span>
+                            <!-- <span class="tech-tag"></span> -->
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/consoleawais12/Snake-Game.git" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="https://consoleawais12.github.io/Snake-Game/" class="project-link primary">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                          <div class="project-card">
+                    <div class="project-image">
+                        <img src="Geometric Art Generator and 1 more page - Personal - Microsoft​ Edge 29-07-2025 23_03_17.PNG" alt="Weather Dashboard">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Geometric Art Generator</h3>
+                        <p class="project-description">
+                            A geometric art generator is a digital tool that creates visually striking artwork composed of geometric shapes, patterns, or designs.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Javascript</span>
+                            <!-- <span class="tech-tag">CSS3</span> -->
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/consoleawais12/Geometric-Art-Generator.git" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                            <a href="https://consoleawais12.github.io/Geometric-Art-Generator/" class="project-link primary">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>  
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">
+                    I'm always interested in new opportunities and exciting projects. 
+                    Let's discuss how we can work together!
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>awaisahmadmizz321@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+91-7205498638</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>NTPC Kaniha,Odisha</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <!-- <form 
+                      action="https://formspree.io/f/xzzvvpyg"
+                                 method="POST"
+                     class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Send Message
+                        </button>
+                    </form>  -->
+                     
+                    <form action="https://formspree.io/f/xzzvvpyg" method="POST" class="contact-form">
+                    <input type="text" name="name" placeholder="Your Name" required />
+                    <input type="email" name="email" placeholder="Your Email" required />
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                    </form>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    © 2025 Awais Ahmad. All rights reserved.
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/consoleawais12" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/awais-ahmad-b3a0b5340?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:awaisahmadmizz321@gmail.com@gmail.com?subject=Hello&body=I%20want%20to%20contact%20you" class="social-link"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
